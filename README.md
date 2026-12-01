@@ -1,4 +1,4 @@
-# Karnataka Rooftop Solar ROI Calculator (Idea B5)
+# Karnataka Rooftop Solar ROI Calculator 
 
 A full-stack, source-backed rooftop solar sizing, financial projection, and DPDP-aligned installer lead capture web application built specifically for residential electricity consumers across **Karnataka, India**.
 
