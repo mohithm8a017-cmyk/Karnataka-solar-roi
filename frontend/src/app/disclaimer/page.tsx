@@ -3,7 +3,7 @@ import { GlassPanel } from "@/components/ui/glass-panel";
 import { Notice } from "@/components/ui/notice";
 
 export const metadata: Metadata = {
-  title: "Disclaimer — estimates only, not financial advice",
+  title: "Disclaimer : estimates only, not financial advice",
   description: "Limits of the Karnataka rooftop solar ROI estimates: quotes, shading, weather, approvals, subsidy, net metering, tariffs and Gruha Jyothi.",
 };
 
@@ -22,8 +22,8 @@ const ITEMS: [string, string][] = [
 
 export default function DisclaimerPage() {
   return (
-    <div className="gd-section" style={{ gap: 22 }}>
-      <header className="gd-view-head" style={{ display: "block" }}>
+    <div className="gd-section gd-section-md">
+      <header className="gd-view-head gd-view-head-block">
         <h1 className="gd-h1">Disclaimer</h1>
         <p className="gd-lead">Please read before relying on any figure on this site.</p>
       </header>
