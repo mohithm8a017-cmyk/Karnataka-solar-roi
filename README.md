@@ -1,6 +1,6 @@
 # Karnataka Rooftop Solar ROI Calculator 
 
-A full-stack, source-backed rooftop solar sizing, financial projection, and DPDP-aligned installer lead capture web application built specifically for residential electricity consumers across **Karnataka, India**.
+A full-stack, source-backed rooftop solar sizing, financial projection, and DPDP-aligned installer lead capture web application built specifically for residential electricity consumers across **Karnataka, India**.https://karnataka-solar-roi-2026.vercel.app
 
 **Built by:** [Mohith M](https://www.linkedin.com/in/mohith-m-51a01b384) · [GitHub](https://github.com/mohithm8a017-cmyk) · `mohith.m8a017@gmail.com`
 
