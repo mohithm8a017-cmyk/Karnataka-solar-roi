@@ -29,7 +29,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         >
           <Link href="/" className="gd-brand" aria-label="Karnataka Solar ROI — home">
             <span className="gd-logo" aria-hidden="true"><SunMedium /></span>
-            <div><strong>Karnataka Solar ROI</strong><small>Rooftop calculator · Idea B5</small></div>
+            <div><strong>Karnataka Solar ROI</strong><small>Rooftop solor energy calculator </small></div>
           </Link>
 
           <div className="gd-top-actions" style={{ position: "relative", zIndex: 31, marginLeft: "auto" }}>
