@@ -1,6 +1,6 @@
 "use client";
 
-import { Calculator, Home, Loader2, MapPin, Sparkles, TriangleAlert } from "lucide-react";
+mport { Calculator, House, Lightning, MapPin, SpinnerGap, Warning } from "@phosphor-icons/react";
 import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { Notice } from "@/components/ui/notice";
@@ -28,9 +28,9 @@ interface Preset {
 
 /** Illustrative inputs only — they fill the form; they are never calculation results. */
 const PRESETS: Preset[] = [
-  { key: "2bhk", label: "2BHK Home · ₹2,500/month", icon: Home, gruha: false, bill: "2500", roof: "30" },
-  { key: "3bhk", label: "3BHK Villa · ₹5,500/month", icon: Home, gruha: false, bill: "5500", roof: "60" },
-  { key: "gj", label: "Gruha Jyothi Household", icon: Sparkles, gruha: true, units: "150", fyAvg: "120", roof: "30" },
+   { key: "2bhk", label: "2BHK Home (₹2,500/month)", icon: House, gruha: false, bill: "2500", roof: "30" },
+  { key: "3bhk", label: "3BHK Villa (₹5,500/month)", icon: House, gruha: false, bill: "5500", roof: "60" },
+  { key: "gj", label: "Gruha Jyothi Household", icon: Lightning, gruha: true, units: "150", fyAvg: "120", roof: "30" },
 ];
 
 type Errors = Partial<Record<"location" | "bill" | "units" | "fyAvg" | "roof" | "load", string>>;
